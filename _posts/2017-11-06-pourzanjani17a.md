@@ -27,6 +27,7 @@ lastpage: 351
 page: 338-351
 order: 338
 cycles: false
+bibtex_author: Pourzanjani, Arya A. and Wu, Tie Bo and Jiang, Richard M. and Cohen, Mitchell J. and Petzold, Linda R.
 author:
 - given: Arya A.
   family: Pourzanjani
